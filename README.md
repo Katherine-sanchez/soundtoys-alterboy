@@ -62,3 +62,4 @@ Adopt one habit from day one: always work on a duplicate track and print the shi
 Soundtoys Alterboy is a trademark of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior and available modes may change between releases.
 
 <!-- m:74b9e40043 -->
+
